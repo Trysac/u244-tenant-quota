@@ -1,6 +1,5 @@
 # trysac-tenant-quota
 
-[![Python versions](https://img.shields.io/pypi/pyversions/trysac-tenant-quota)](https://pypi.org/project/trysac-tenant-quota/)
 [![CI](https://github.com/Trysac/u244-tenant-quota/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u244-tenant-quota/actions)
 
 Per-tenant usage quotas over **UTC calendar windows** for SaaS backends.
